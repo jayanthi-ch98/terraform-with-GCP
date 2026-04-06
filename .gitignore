@@ -1,5 +1,7 @@
 # Local .terraform directories
 **/.terraform/*
+*.json
+terraform-project-*.json
 
 # .tfstate files
 *.tfstate
